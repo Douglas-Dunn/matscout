@@ -1,0 +1,26 @@
+# =============================================================================
+# MatScout - Requirements
+# =============================================================================
+# Install with: pip install -r requirements.txt
+# Make sure your virtual environment is active first!
+# =============================================================================
+
+# --- Web Interface ---
+streamlit>=1.30.0            # The web app framework
+
+# --- Materials Science Core ---
+pymatgen>=2024.1.1           # Crystal structure analysis, phase diagrams
+mp-api>=0.41.0               # Materials Project API client
+
+# --- Multi-Database Search ---
+optimade[client]>=1.1.0      # OPTIMADE client for querying 27+ databases
+
+# --- Data Handling ---
+pandas>=2.0.0                # DataFrames (tabular data manipulation)
+numpy>=1.24.0                # Numerical computing (pymatgen depends on this)
+
+# --- Configuration ---
+python-dotenv>=1.0.0         # Load API keys from .env file
+
+# --- Crystal Structure Visualization (Layer 1 bonus) ---
+py3Dmol>=2.0.0               # 3D molecule/crystal viewer in browser
