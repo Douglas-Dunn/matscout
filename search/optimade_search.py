@@ -153,10 +153,13 @@ def _query_single_provider(
         # requests.get() sends an HTTP GET request to the URL
         # timeout= prevents waiting forever if a server is slow
         response = requests.get(
-    url, 
-    params=params, 
+    url,
+    params=params,
     timeout=timeout,
-    headers={"User-Agent": "MatScout/0.1 (materials screening tool)"}
+    headers={
+        "User-Agent": "MatScout/0.1 (materials screening tool; Python/requests)",
+        "Accept": "application/json",
+    },
 )
 
         # Check if the request was successful

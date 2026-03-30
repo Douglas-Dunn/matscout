@@ -44,8 +44,10 @@ OPTIMADE_PROVIDERS = {
     "COD": "https://www.crystallography.net/cod/optimade",
     "NOMAD": "https://nomad-lab.eu/prod/v1/optimade",
     "Alexandria": "https://alexandria.icams.rub.de/pbe",
-    "Materials Cloud": "https://aiida.materialscloud.org/mc3d/optimade",
+    "Materials Cloud": "https://optimade.materialscloud.org/main/mc3d-pbe-v1",
 }
+
+OPTIMADE_TIMEOUT = 90
 
 # Timeout for OPTIMADE queries (seconds per provider)
 # Some providers are slow — we don't want to wait forever
